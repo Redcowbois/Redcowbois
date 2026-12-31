@@ -3,46 +3,51 @@
 **MSc Computer Science @ McGill University · Systems, Distributed Backends & ML Infrastructure**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jiaqi--kevin--yang.dev-181717?style=flat-square&logo=vercel&logoColor=white)](https://jiaqi-kevin-yang.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jiaqi-kevin-yang/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jiaqi.kevin.yang@outlook.com)
 
 ---
 
 ### Snapshot
 
 - **Incoming:** Platform Developer Intern at **Loto-Québec** (Winter 2027, Montreal)
-- **Previously:** QA Automation Intern at **dormakaba** — built physical smart-lock testing jigs, a 1,000-user Locust load-testing harness, and AWS SSO / Parameter Store secrets integration
-- **Teaching:** Graduate TA at **McGill University** for Computer Architecture (guiding 200+ students through MIPS assembly and hardware labs)
-- **Focus:** Durable backend tooling, systems programming, computer graphics/vision, and ML inference pipelines
+- **Previously:** QA Automation Intern at **dormakaba**, built physical smart-lock testing jigs, a 1,000-user Locust load-testing harness, and AWS SSO / Parameter Store secrets integration
+- **Teaching:** Graduate TA at **McGill University** for Computer Systems, guiding 200+ students through circuits, MIPS assembly and caching.
+- **Focus:** Durable backend engineering, systems programming, and ML inference pipelines.
 
 ---
 
-### Selected Projects
+### Pinned Projects
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
-| **[`mai-solver`](https://github.com/Redcowbois/mai-solver)** | `C++` `Python` `pybind11` `CMake` | Hand-placement kinematics solver for *maimai DX* using a C++ Viterbi engine, `scipy.optimize` cost calibration, and a fine-tuned LLM pipeline |
-| **C-to-MIPS Compiler** | `Java` `MIPS` | Recursive-descent parser, multi-pass AST semantic validation, and Chaitin's graph-coloring register allocator |
-| **Ataxx Game AI** | `Python` | Minimax with Alpha-Beta pruning, iterative deepening, and move-folding — halved depth-4 latency to reach depth 7 under a 2s turn limit |
-| **Collaborative LaTeX Editor** | `React` `TypeScript` | Real-time multi-user cursor synchronization with instant PDF preview rendering |
-| **Distributed Middleware Server** | `Java` `TCP` | Multi-threaded non-blocking socket server engineered for concurrent state management and deadlock avoidance |
+| **[`mai-solver`](https://github.com/Redcowbois/mai-solver)** | `C++` `Python` `FastAPI` | Hand-placement kinematics solver for *maimai DX* using a C++ Viterbi engine, `scipy.optimize` cost calibration, and a fine-tuned LLM pipeline |
+| **[`Omni-Study-Helper`](https://github.com/Redcowbois/Omni-Study-Helper)** | `Python` `Django` `JavaScript` | Full-stack Django web app using local Qwen 2.5 to generate summaries, flashcards, quizzes, and study podcasts |
+| **[`ataxx-demo`](https://github.com/Redcowbois/ataxx-demo)** | `Python` `JavaScript` `Docker` | Interactive demo of an Ataxx game-playing agent for the COMP424 final project |
+| **[`SmartBell`](https://github.com/Redcowbois/SmartBell)** | `C` `Python` `Assembly` | Smart dumbbell embedded firmware and companion web app |
+| **[`jiaqi-kevin-yang-portfolio`](https://github.com/Redcowbois/jiaqi-kevin-yang-portfolio)** | `HTML` `CSS` `JavaScript` | Personal portfolio website ([`jiaqi-kevin-yang.dev`](https://jiaqi-kevin-yang.dev)) |
+| **[`NPC-AI-Language`](https://github.com/Redcowbois/NPC-AI-Language)** | `Langium` `TypeScript` `C#` `Unity` | Langium-based DSL and Unity framework with static validation for scripting hierarchical NPC behaviors without coding |
 
 ---
 
 ### Toolkit
 
-- **Languages:** C++, Python, Java, TypeScript, C, MIPS Assembly, SQL
-- **Systems & Infra:** Docker, Linux (Ubuntu), AWS (SSO, Parameter Store), Cloudflare Tunnels, CMake, Git, Locust, Flask
-- **Graphics, Vision & ML:** OpenGL / ModernGL, NumPy, PyTorch, `scipy`, vLLM, LoRA / QLoRA
+- **Languages:** C++, Python, Java, TypeScript, C#, SQL
+- **Systems & Infra:** Docker, Linux (Ubuntu), AWS (SSO, Parameter Store), Cloudflare Tunnels, CMake, Git, Locust, Flask, FastAPI 
+- **Graphics, Vision & ML:** OpenGL / ModernGL, NumPy, PyTorch, scipy, vLLM, LoRA / QLoRA
 
 ---
 
 ### Off the Clock
 
-- **Atarashii Naginata:** Training twice a week with the McGill Student Naginata Club (and keeping the club's 24/7 Minecraft server + self-hosted Umami analytics alive on a repurposed 8 GB Ubuntu laptop).
-- **Rhythm Games:** Playing *Pump It Up* and *maimai DX* — the latter being the direct excuse to build a C++ kinematics solver.
-- **Everything Else:** Grinding Japanese grammar on Anki, skiing around Montreal, and trying to keep softcover manga corners intact in a backpack.
+- **Atarashii Naginata:** Training twice a week with the McGill Student Naginata Club. VP Finance of the club, taking care of all things compliance and funding. 
+- **Rhythm Games:** Playing *osu*, *Pump It Up* and *maimai DX*. Unfortunately I am not 
+- **Everything Else:** Grinding Japanese grammar and vocabulary, cycling around Montreal, and rock climbing. 
 
 ---
 
 <sub>Open to Summer / Fall 2027 SWE & ML Systems internships · More details at <a href="https://jiaqi-kevin-yang.dev">jiaqi-kevin-yang.dev</a></sub>
+
+<p align="center">
+  <img src="shrimp-spin.gif" width="120" alt="Spinning shrimp with a naginata" />
+</p>
