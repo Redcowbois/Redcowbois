@@ -41,13 +41,20 @@
 ### Off the Clock
 
 - **Atarashii Naginata:** Training twice a week with the McGill Student Naginata Club. VP Finance of the club, taking care of all things compliance and funding. 
-- **Rhythm Games:** Playing *osu*, *Pump It Up* and *maimai DX*. Unfortunately I am not 
+- **Rhythm Games:** Playing *osu*, *Pump It Up* and *maimai DX*. Click to the beat!
 - **Everything Else:** Grinding Japanese grammar and vocabulary, cycling around Montreal, and rock climbing. 
 
 ---
+### Dream
 
-<sub>Open to Summer / Fall 2027 SWE & ML Systems internships · More details at <a href="https://jiaqi-kevin-yang.dev">jiaqi-kevin-yang.dev</a></sub>
+- Bikepack through Europe. From Spain to Turkey.
+
+
+---
 
 <p align="center">
   <img src="shrimp-spin.gif" width="120" alt="Spinning shrimp with a naginata" />
 </p>
+
+<sub>Open to Summer / Fall 2027 SWE & ML Systems internships · More details at <a href="https://jiaqi-kevin-yang.dev">jiaqi-kevin-yang.dev</a></sub>
+
